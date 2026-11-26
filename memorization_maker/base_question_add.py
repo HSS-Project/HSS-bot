@@ -162,7 +162,7 @@ class Add:
             prompt += "\nPDFから抽出したテキストの補助情報:\n" + extracted_text
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-4-hydrogen",
             contents=[prompt, uploaded_pdf],
         )
         raw_text = getattr(response, "text", "") or ""
